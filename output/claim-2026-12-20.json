@@ -19,12 +19,12 @@
     {
       "skuId": "com.activision.callofduty.shooter.tier_1d_0_0",
       "name": "DAILY GIFT",
-      "status": "ACTIVE",
+      "status": "PURCHASE_LIMIT_REACHED",
       "buyUrl": "https://order-sg.codashop.com/claim-freebie-reward",
-      "remaining": 1,
+      "remaining": 0,
       "limit": 1,
       "refreshRate": 86400.0,
-      "refreshAtUnix": 1797811200
+      "refreshAtUnix": 1797811199
     },
     {
       "skuId": "com.activision.callofduty.webstore2_a_0_0",
@@ -37,19 +37,7 @@
       "refreshAtUnix": 10437551999
     }
   ],
-  "ok": true,
-  "claims": [
-    {
-      "skuId": "com.activision.callofduty.shooter.tier_1d_0_0",
-      "name": "DAILY GIFT",
-      "ok": true,
-      "result_code": 0,
-      "result": "SUCCESS",
-      "response": {
-        "RESULT_CODE": 0,
-        "errorCode": "",
-        "errorMsg": ""
-      }
-    }
-  ]
+  "ok": false,
+  "step": "select",
+  "error": "no claimable freebie: DAILY GIFT (PURCHASE_LIMIT_REACHED, remaining 0), FREE BACKPACK + CHARM (PURCHASE_LIMIT_REACHED, remaining 0)"
 }
